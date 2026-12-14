@@ -11,9 +11,11 @@ import pyautogui
 pyautogui.FAILSAFE = True
 
 
+import os
+
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com/mako-daniel/workflows/metin2-gyilkossag-kove-detector",
-    api_key="CbYd0SH3u8m3kceeW7BZ",
+    api_key=os.environ["ROBOFLOW_API_KEY"],
 ).configure(InferenceConfiguration(api_key_transport="header"))
 
 WORKSPACE_NAME = "mako-daniel"
