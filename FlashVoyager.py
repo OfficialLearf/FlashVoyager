@@ -18,8 +18,8 @@ client = InferenceHTTPClient(
     api_key=os.environ["ROBOFLOW_API_KEY"],
 ).configure(InferenceConfiguration(api_key_transport="header"))
 
-WORKSPACE_NAME = "mako-daniel"
-WORKFLOW_ID = "metin2-stone-flagging-1788858720044"
+WORKSPACE_NAME = "WORKSPACE_NAME"
+WORKFLOW_ID = "WORKFLOW_ID"
 
 
 
